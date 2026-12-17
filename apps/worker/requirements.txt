@@ -1,7 +1,7 @@
 celery>=5.7.0
 redis>=8.2.0
 sqlalchemy>=2.1.10
-psycopg[binary]>=3.3.9
+psycopg[binary]>=3.3.10
 pydantic-settings>=2.16.4
 pyyaml>=6.0.4
 opensearch-py>=3.2.0
