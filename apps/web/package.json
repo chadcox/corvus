@@ -17,7 +17,7 @@
   "dependencies": {
     "@fontsource/libre-franklin": "^5.3.1",
     "@fontsource/red-hat-mono": "^5.3.1",
-    "@fontsource/syne": "^5.3.1",
+    "@fontsource/syne": "^6.0.0",
     "@tanstack/react-virtual": "^3.15.4",
     "react": "^19.0.0",
     "react-dom": "^19.3.1",
